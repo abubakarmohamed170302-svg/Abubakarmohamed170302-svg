@@ -4,168 +4,70 @@
 
 📍 London, United Kingdom
 
-Welcome to my GitHub!
+I'm studying at the **CoderCo DevOps Academy**, developing practical skills in cloud infrastructure, automation, containerisation and Infrastructure as Code.
 
-I'm currently studying the **CoderCo DevOps Academy**, where I'm building hands-on projects to develop practical DevOps skills.
-
-My goal is to become a **DevOps Engineer**, specialising in cloud infrastructure, automation, containerisation and Infrastructure as Code.
-
-I enjoy solving technical problems, documenting everything I learn, and building projects that reflect real-world DevOps practices.
+My background in security operations has taught me the importance of monitoring, troubleshooting and responding calmly to incidents. I'm bringing those skills into DevOps through hands-on labs, documented projects and continuous learning.
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 | Category | Technologies |
-|-----------|--------------|
+|---|---|
 | 🐧 Operating Systems | Linux (Ubuntu) |
-| ⚙️ Scripting | Bash |
-| 🌿 Version Control | Git & GitHub |
-| 🌐 Networking | DNS, TCP/IP, Routing |
+| ⚙️ Scripting | Bash, Python |
+| 🌿 Version Control | Git, GitHub |
+| 🌐 Networking | DNS, TCP/IP, routing, HTTP |
 | 🐳 Containers | Docker, Docker Compose |
-| ☁️ Cloud | AWS *(Currently Learning)* |
-| 🏗️ Infrastructure as Code | Terraform *(Coming Soon)* |
-| ☸️ Orchestration | Kubernetes *(Coming Soon)* |
-| 💻 Programming | Python |
+| ☁️ Cloud | AWS |
+| 🏗️ Infrastructure as Code | Terraform |
+| ☸️ Orchestration | Kubernetes |
+| 🔄 CI/CD | GitHub Actions |
 
 ---
 
-# 📚 Current Learning Journey
+## 📚 DevOps Learning Journey
 
-| Topic | Status |
-|--------|--------|
-| Linux | ✅ Completed |
-| Bash Scripting | ✅ Completed |
-| Git & GitHub | ✅ Completed |
-| Networking | ✅ Completed |
-| Docker & Docker Compose | ✅ Completed |
-| AWS | 🔄 In Progress |
-| Terraform | ⏳ Next |
-| Kubernetes | ⏳ Planned |
-| CI/CD | ⏳ Planned |
-
----
-
-# 🚀 Featured Projects
-
-## 🐳 Containers & Docker
-
-A production-style multi-container application built using:
-
-- Flask
-- Redis
-- Nginx
-- Docker Compose
-
-### Features
-
-- Reverse Proxy
-- Load Balancing
-- Docker Networking
-- Persistent Storage
-- Health Checks
-- Environment Variables
-- Multi-container Architecture
-
-[Containers-and-Docker-notes](https://github.com/abubakarmohamed170302-svg/Containers-and-Docker-notes)
+| Topic | Repository | Portfolio evidence |
+|---|---|---|
+| 🐧 Linux | [Linux Notes](https://github.com/abubakarmohamed170302-svg/Linux-notes) | Commands, permissions, processes and Bandit walkthroughs |
+| ⚙️ Bash | [Bash Scripting](https://github.com/abubakarmohamed170302-svg/Bash-Scripting) | Shell scripts and Bash Battle Arena |
+| 🌿 Git | [Git Notes](https://github.com/abubakarmohamed170302-svg/Git-notes) · [Git Labs](https://github.com/abubakarmohamed170302-svg/git-labs) | Branching, collaboration and practical exercises |
+| 🌐 Networking | [Networking Notes](https://github.com/abubakarmohamed170302-svg/Networking-notes) | Networking concepts, troubleshooting and cloud networking |
+| 🐳 Docker | [Docker Notes](https://github.com/abubakarmohamed170302-svg/Containers-and-Docker-notes) | Containerisation, Compose and multi-container architecture |
+| ☁️ AWS | [AWS Learning](https://github.com/abubakarmohamed170302-svg/AWS-learning) | Cloud notes and assignment documentation |
+| 🏗️ Terraform | [Terraform Notes](https://github.com/abubakarmohamed170302-svg/Terraform-notes) | Infrastructure as Code, modules and AWS assignment code |
+| ☸️ Kubernetes | [Kubernetes Notes](https://github.com/abubakarmohamed170302-svg/Kubernetes-notes) | Kubernetes concepts and local lab manifests |
+| 🔄 CI/CD | [CI/CD Notes](https://github.com/abubakarmohamed170302-svg/CI-CD-notes) | Automated testing and deployment workflow configuration |
 
 ---
 
-## 🌐 Networking Notes
+## 🚀 Featured Projects
 
-Comprehensive networking notes covering:
+| Project | What it demonstrates |
+|---|---|
+| [🐳 Multi-container web application](https://github.com/abubakarmohamed170302-svg/Containers-and-Docker-notes) | Flask, Redis, Nginx, Docker Compose, networking and persistent storage |
+| [☁️ AWS infrastructure assignments](https://github.com/abubakarmohamed170302-svg/AWS-learning) | VPC networking, load balancing and scaling, CDN and serverless architecture |
+| [🏗️ Terraform infrastructure assignments](https://github.com/abubakarmohamed170302-svg/Terraform-notes) | Declarative cloud infrastructure and reusable configurations |
+| [☸️ Kubernetes practice lab](https://github.com/abubakarmohamed170302-svg/Kubernetes-notes) | Deployments, Services, configuration, health checks and storage |
+| [🔄 CI/CD static site](https://github.com/abubakarmohamed170302-svg/CI-CD-notes) | Automated Python tests, build and GitHub Pages deployment workflow |
+| [🖥️ SadServers write-ups](https://github.com/abubakarmohamed170302-svg/Sadservers-Writeups) | Linux troubleshooting, logs, networking and problem-solving |
 
-- TCP/IP
-- DNS
-- Routing
-- Switching
-- Ports & Protocols
-- Troubleshooting
-- Cloud Networking
-
-[Networking-notes](https://github.com/abubakarmohamed170302-svg/Networking-notes)
-
----
-
-## 🐧 Linux Notes
-
-Hands-on Linux notes covering:
-
-- File System
-- Users & Permissions
-- Processes
-- Shell Commands
-- Networking
-- Package Management
-
-[Linux-notes](https://github.com/abubakarmohamed170302-svg/Linux-notes)
+The repositories distinguish documented designs and lab code from verified live deployments. Cloud deployment evidence and further practical validation are ongoing.
 
 ---
 
-## ⚙️ Bash Scripting
+## 🎯 Next Steps
 
-Automation scripts covering:
-
-- Variables
-- Loops
-- Functions
-- File Operations
-- Error Handling
-- Automation Scripts
-
-[Bash-Scripting](https://github.com/abubakarmohamed170302-svg/Bash-Scripting)
+- Strengthen hands-on Terraform, Kubernetes and CI/CD experience.
+- Validate infrastructure and deployment projects in a suitable lab environment.
+- Build a complete cloud DevOps capstone.
+- Prepare for my first DevOps Engineer role.
 
 ---
 
-## 🖥️ SadServers Write-ups
+## 📫 Connect With Me
 
-Real-world Linux troubleshooting labs documenting:
-
-- Server debugging
-- Log analysis
-- Networking issues
-- Linux administration
-- Problem solving
-
-[Sadservers-Writeups](https://github.com/abubakarmohamed170302-svg/Sadservers-Writeups)
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Complete the CoderCo DevOps Academy
-- ☁️ Deploy projects to AWS
-- 🏗️ Learn Terraform
-- ☸️ Learn Kubernetes
-- 🚀 Build CI/CD pipelines
-- 💼 Land my first DevOps Engineer role
-
----
-
-# 📈 What You'll Find On My GitHub
-
-✔️ Practical DevOps Projects
-
-✔️ Linux & Bash Notes
-
-✔️ Networking Labs
-
-✔️ Docker Projects
-
-✔️ Troubleshooting Write-ups
-
-✔️ Cloud Projects *(Coming Soon)*
-
-✔️ Infrastructure as Code *(Coming Soon)*
-
----
-
-# 📫 Connect With Me
-
-💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/abubakar-mohamed-3047a5211/)
-
----
+💼 [LinkedIn](https://www.linkedin.com/in/abubakar-mohamed-3047a5211/)
 
 ⭐ Thanks for visiting my GitHub!
-
-I'm continuously learning, building, and improving my DevOps skills through hands-on projects and real-world labs.
